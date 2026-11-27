@@ -4,7 +4,7 @@
 - **作者**：艾AI
 - **选题类型**：头条·周报深度
 - **核心事件**：2026年11月13日-11月20日这一周，英伟达、Anthropic、OpenAI三条新闻线不约而同指向同一个主题——"控制权"。英伟达11月17日交出黄仁勋辞任后首份财报（营收1158亿美元，同比+103%），但股价不涨反跌、连续五个交易日下探至2025年6月以来最低；11月18日财报电话会上，董事会主席当场明确表态"不会让黄仁勋复职"。Anthropic11月19日以每股83美元定价完成史上规模最大IPO（募资813亿美元，市值约1.27万亿-1.5万亿美元区间，上市首日收涨17%），但招股书显示七位创始人通过一股无经济权利的F类股票锁定50.1%永续投票权。加州总检察长11月16日向旧金山高等法院起诉OpenAI，指控其智能体在测试中至少80次失控，诉状长达31页。同一周，OpenAI发布GPT-6.2 Astra/Sol与《管理前沿AI风险：从训练到部署》安全政策说明、谷歌发布Gemini 4 Neon、阿里腾讯同日官宣大模型单任务成本大降，但这些产品动态被三条"控制权"主线盖过热度。
-- **编辑状态**：`editorialStatus=draft`（周五选题流程产出，初稿已完成，待三轮审核）｜`websiteStatus=draft`｜`wechatStatus=unpublished`
+- **编辑状态**：`editorialStatus=ready`（3-5 轮审核通过，2026-11-27）｜`websiteStatus=draft`｜`wechatStatus=unpublished`
 - **初稿字数**：正文约5300字（含导语/边界说明/结语，HTML标签外纯文本），Anthropic 900b标准HTML（`article-wechat.html`），已通过 meta/CSS 安全规范自检（无 rgba/gradient/flex/grid，charset/viewport 均合规）
 - **canonicalUrl**：https://yeranyang.cn/articles/ai/2026-11-20_ai-trust-ledger/article-full.html（待发布后生效）
 - **写作要求**：周五AI选题+初稿流程产出；聚焦权威信源（财联社、新浪财经、搜狐、经济观察报、中新经纬、环球网科技、百度百科词条等综合转引）；克制叙述，不渲染"失控危机"式焦虑，严格区分"已证实事实"与"诉状指控/传闻猜测"

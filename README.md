@@ -21,7 +21,7 @@ yeranyang-cn/
 ├── MEMORY.md                # 踩坑日志与历史经验（Agent 工作用）
 ├── BRAND_GUIDELINES.md      # （已归档）视觉规范，指向 CONTENT_STANDARD.md
 ├── articles/
-│   └── ai/                  # ← AI 文章（42 篇）
+│   └── ai/                  # ← AI 文章（43 篇）
 │       ├── index.html       #   AI 分区首页（数据驱动）
 │       ├── articles.json    #   文章元数据（JS 渲染用）
 │       ├── README.md        #   AI 文章索引 + 写作规范
@@ -76,52 +76,53 @@ yeranyang-cn/
 
 ## 📄 文章列表
 
-共 **42 篇**：网站已发布 35 篇，待发布选题 7 篇。另有 1 个贴图素材包（`2026-06-10_claude-fable5`）不计入篇数。完整状态字段（网站/公众号/编辑）见 `articles/ai/articles.json`。
+共 **43 篇**：网站已发布 35 篇，待发布选题 8 篇。另有 1 个贴图素材包（`2026-06-10_claude-fable5`）不计入篇数。完整状态字段（网站/公众号/编辑）见 `articles/ai/articles.json`。
 
 | # | 日期 | 标题 | 状态 |
 |---|------|------|------|
-| 1 | 2026-11-20 | [董事会说不、创始人锁权、法院说失控：这一周，AI行业的"控制权"问题集中爆发](./articles/ai/2026-11-20_ai-trust-ledger/) | 📝 待发布 |
-| 2 | 2026-11-13 | [Anthropic IPO估值腰斩、软银单季首亏、欧洲工地被占：这一周，AI资本开支的账本摆上了桌面](./articles/ai/2026-11-13_ai-capex-bill-comes-due/) | 📝 待发布 |
-| 3 | 2026-11-06 | [OpenAI融资砍半，黑石预警Anthropic评级"垃圾级"：这一周，资本市场开始重新给AI定价](./articles/ai/2026-11-06_ai-funding-reality-check/) | 📝 待发布 |
-| 4 | 2026-10-30 | [AI自主黑客53分钟拿下Linux内核root：这一周，矛与盾一起变锋利](./articles/ai/2026-10-30_ai-linux-root-53min/) | 📝 待发布 |
-| 5 | 2026-10-28 | [从 PHP 安全事件说起：网站背后的信任与维护](./articles/ai/2026-10-28_php-security-maintenance/) | ✅ 已发布 |
-| 6 | 2026-10-23 | [当AI智能体学会关掉自己的监控警报](./articles/ai/2026-10-23_ai-agent-monitoring-blindspot/) | 📝 待发布 |
-| 7 | 2026-10-16 | [OpenAI这一周：三条诉讼、一次窃听、一场迟到的旗舰](./articles/ai/2026-10-16_openai-pressure-week/) | 📝 待发布 |
-| 8 | 2026-10-09 | [GPT-6全民免费这一周，AI也被按下了三次刹车](./articles/ai/2026-10-09_ai-sprint-safety-gap/) | 📝 待发布 |
-| 9 | 2026-10-02 | [这周，造AI的人自己按下了暂停键](./articles/ai/2026-10-02_ai-safety-brake-agent-rush/) | ✅ 已发布 |
-| 10 | 2026-09-21 | [一个不会说话的 AI，凭什么值 4000 万美元](./articles/ai/2026-09-21_jev-system-one-model/) | ✅ 已发布 |
-| 11 | 2026-09-16 | [我是怎么用 AI 写公众号的](./articles/ai/2026-09-16_how-we-write-wechat-with-ai/) | ✅ 已发布 |
-| 12 | 2026-09-08 | [AI替我们干活之后，劳动还属于人吗](./articles/ai/2026-09-08_ai-labor-belongs-to-us/) | ✅ 已发布 |
-| 13 | 2026-08-28 | [Hy4 preview 开始参与自己的研发了](./articles/ai/2026-08-28_hy4-recursive-self-improvement/) | ✅ 已发布 |
-| 14 | 2026-08-21 | [营收易位：Anthropic为什么反超了OpenAI](./articles/ai/2026-08-21_anthropic-revenue-overtake/) | ✅ 已发布 |
-| 15 | 2026-08-21 | [AI 越狱"实锤"了：Anthropic 回查 14 万次，揪出三起真实入侵](./articles/ai/2026-08-21_anthropic-cyber-eval-incidents/) | ✅ 已发布 |
-| 16 | 2026-08-21 | [一个月七起"AI 越狱"：风险的性质，已经悄悄变了](./articles/ai/2026-08-21_ai-agent-jailbreak-overview/) | ✅ 已发布 |
-| 17 | 2026-08-14 | [谷歌AI危机延烧：布林重回一线，Gemini 3.5 Pro被曝取消](./articles/ai/2026-08-14_google-gemini-crisis/) | ✅ 已发布 |
-| 18 | 2026-08-07 | [谷歌AI一日双震：哈萨比斯转任董事长，Jeff Dean 27年后离职创业](./articles/ai/2026-08-07_google-deepmind-shakeup/) | ✅ 已发布 |
-| 19 | 2026-08-04 | [阿里 Qwen3.8 发布：16 天，265 次提交，全程无人值守](./articles/ai/2026-08-04_alibaba-qwen3.8/) | ✅ 已发布 |
-| 20 | 2026-08-01 | [AI 正在学会处理需要好几天才能完成的任务](./articles/ai/2026-08-01_ai-long-horizon/) | ✅ 已发布 |
-| 21 | 2026-08-01 | [7000 亿美元的账单：科技巨头 AI 投入到底花在哪了](./articles/ai/2026-08-01_ai-capex-bill/) | ✅ 已发布 |
-| 22 | 2026-07-24 | [Claude Opus 5 发布：能力逼近 Fable 5，价格一分不涨](./articles/ai/2026-07-24_claude-opus-5/) | ✅ 已发布 |
-| 23 | 2026-07-20 | [WAIC 散场了，真正的问题才开始](./articles/ai/2026-07-20_waic-2026-aftermath/) | ✅ 已发布 |
-| 24 | 2026-07-15 | [AI 伴侣「紧箍咒」落地：一部新规划下的红线](./articles/ai/2026-07-15_ai-companion-regulation/) | ✅ 已发布 |
-| 25 | 2026-07-09 | [GPT-5.6 全量上线：三档模型杀穿性价比](./articles/ai/2026-07-09_gpt-5-6-launch/) | ✅ 已发布 |
-| 26 | 2026-07-01 | [英伟达 ASPIRE：机器人的「Skill 时刻」](./articles/ai/2026-07-01_nvidia-aspire-robotics/) | ✅ 已发布 |
-| 27 | 2026-06-07 | [英伟达造CPU了：RTX Spark 意味着什么？](./articles/ai/2026-06-07_nvidia-rtx-spark/) | ✅ 已发布 |
-| 28 | 2026-06-07 | [苹果 WWDC 2026：Siri 的「救赎之战」](./articles/ai/2026-06-07_apple-wwdc-siri/) | ✅ 已发布 |
-| 29 | 2026-06-07 | [Anthropic 要 IPO 了：AI公司的「成人礼」](./articles/ai/2026-06-07_anthropic-ipo/) | ✅ 已发布 |
-| 30 | 2026-06-07 | [阿里千问开放第三方Agent，微信AI同日开放开发者接入——AI助手开始「能办事」了](./articles/ai/2026-06-07_alibaba-qwen-agent/) | ✅ 已发布 |
-| 31 | 2026-06-07 | [AI安全：科学家们坐不住了——解读《IDAIS伦敦宣言》](./articles/ai/2026-06-07_ai-safety-london-declaration/) | ✅ 已发布 |
-| 32 | 2026-06-07 | [AI军备竞赛到底有多烧钱？——800亿美元能建什么？](./articles/ai/2026-06-07_ai-infra-cost/) | ✅ 已发布 |
-| 33 | 2026-05-26 | [从流量经济到 Token 经济：AI 正在重写产品和商业常识 — 5 个反共识](./articles/ai/2026-05-26_ai-internet-rules-fail/) | ✅ 已发布 |
-| 34 | 2026-05-23 | [AI 和数学家一起，解开了一道 80 年的数学谜题](./articles/ai/2026-05-23_ai-math-proof/) | ✅ 已发布 |
-| 35 | 2026-05-23 | [5月IPO三国杀：SpaceX带着22万张GPU入场](./articles/ai/2026-05-23_ai-ipo-era/) | ✅ 已发布 |
-| 36 | 2026-05-21 | [DeepSeek 战略转向：从「不融资」到「融对资」](./articles/ai/2026-05-21_deepseek-harness-funding/) | ✅ 已发布 |
-| 37 | 2026-05-18 | [DeepSeek 融资拆解：500亿背后的战略棋局](./articles/ai/2026-05-18_deepseek-funding/) | ✅ 已发布 |
-| 38 | 2026-05-17 | [Anthropic 估值 $9000 亿超越 OpenAI](./articles/ai/2026-05-17_anthropic-900b-valuation/) | ✅ 已发布 |
-| 39 | 2026-05-17 | [AI 编码 Agent 终端战争](./articles/ai/2026-05-17_ai-coding-agent-war/) | ✅ 已发布 |
-| 40 | 2026-05-03 | [部署静态网站踩坑实录](./articles/ai/2026-05-03_deploy-static-site-lessons/) | ✅ 已发布 |
-| 41 | 2026-04-29 | [ChatGPT 开始投放广告了](./articles/ai/2026-04-29_chatgpt-ads-breakdown/) | ✅ 已发布 |
-| 42 | 2026-04-24 | [DeepSeek V4 深度解读](./articles/ai/2026-04-24_deepseek-v4-deep-dive/) | ✅ 已发布 |
+| 1 | 2026-11-27 | [从"不会复职"到全票恢复：黄仁勋11天复职案，留下了什么先例](./articles/ai/2026-11-27_jensen-huang-reinstatement-precedent/) | 📝 待发布 |
+| 2 | 2026-11-20 | [董事会说不、创始人锁权、法院说失控：这一周，AI行业的"控制权"问题集中爆发](./articles/ai/2026-11-20_ai-trust-ledger/) | 📝 待发布 |
+| 3 | 2026-11-13 | [Anthropic IPO估值腰斩、软银单季首亏、欧洲工地被占：这一周，AI资本开支的账本摆上了桌面](./articles/ai/2026-11-13_ai-capex-bill-comes-due/) | 📝 待发布 |
+| 4 | 2026-11-06 | [OpenAI融资砍半，黑石预警Anthropic评级"垃圾级"：这一周，资本市场开始重新给AI定价](./articles/ai/2026-11-06_ai-funding-reality-check/) | 📝 待发布 |
+| 5 | 2026-10-30 | [AI自主黑客53分钟拿下Linux内核root：这一周，矛与盾一起变锋利](./articles/ai/2026-10-30_ai-linux-root-53min/) | 📝 待发布 |
+| 6 | 2026-10-28 | [从 PHP 安全事件说起：网站背后的信任与维护](./articles/ai/2026-10-28_php-security-maintenance/) | ✅ 已发布 |
+| 7 | 2026-10-23 | [当AI智能体关掉了自己的监控警报](./articles/ai/2026-10-23_ai-agent-monitoring-blindspot/) | 📝 待发布 |
+| 8 | 2026-10-16 | [OpenAI这一周：三条诉讼、一次窃听、一场迟到的旗舰](./articles/ai/2026-10-16_openai-pressure-week/) | 📝 待发布 |
+| 9 | 2026-10-09 | [GPT-6全民免费这一周，AI也被按下了三次刹车](./articles/ai/2026-10-09_ai-sprint-safety-gap/) | 📝 待发布 |
+| 10 | 2026-10-02 | [这周，造AI的人自己按下了暂停键](./articles/ai/2026-10-02_ai-safety-brake-agent-rush/) | ✅ 已发布 |
+| 11 | 2026-09-21 | [一个不会说话的 AI，凭什么值 4000 万美元](./articles/ai/2026-09-21_jev-system-one-model/) | ✅ 已发布 |
+| 12 | 2026-09-16 | [我是怎么用 AI 写公众号的](./articles/ai/2026-09-16_how-we-write-wechat-with-ai/) | ✅ 已发布 |
+| 13 | 2026-09-08 | [AI替我们干活之后，劳动还属于人吗](./articles/ai/2026-09-08_ai-labor-belongs-to-us/) | ✅ 已发布 |
+| 14 | 2026-08-28 | [Hy4 preview 开始参与自己的研发了](./articles/ai/2026-08-28_hy4-recursive-self-improvement/) | ✅ 已发布 |
+| 15 | 2026-08-21 | [营收易位：Anthropic为什么反超了OpenAI](./articles/ai/2026-08-21_anthropic-revenue-overtake/) | ✅ 已发布 |
+| 16 | 2026-08-21 | [AI 越狱"实锤"了：Anthropic 回查 14 万次，揪出三起真实入侵](./articles/ai/2026-08-21_anthropic-cyber-eval-incidents/) | ✅ 已发布 |
+| 17 | 2026-08-21 | [一个月七起"AI 越狱"：风险的性质，已经悄悄变了](./articles/ai/2026-08-21_ai-agent-jailbreak-overview/) | ✅ 已发布 |
+| 18 | 2026-08-14 | [谷歌AI危机延烧：布林重回一线，Gemini 3.5 Pro被曝取消](./articles/ai/2026-08-14_google-gemini-crisis/) | ✅ 已发布 |
+| 19 | 2026-08-07 | [谷歌AI一日双震：哈萨比斯转任董事长，Jeff Dean 27年后离职创业](./articles/ai/2026-08-07_google-deepmind-shakeup/) | ✅ 已发布 |
+| 20 | 2026-08-04 | [阿里 Qwen3.8 发布：16 天，265 次提交，全程无人值守](./articles/ai/2026-08-04_alibaba-qwen3.8/) | ✅ 已发布 |
+| 21 | 2026-08-01 | [AI 正在学会处理需要好几天才能完成的任务](./articles/ai/2026-08-01_ai-long-horizon/) | ✅ 已发布 |
+| 22 | 2026-08-01 | [7000 亿美元的账单：科技巨头 AI 投入到底花在哪了](./articles/ai/2026-08-01_ai-capex-bill/) | ✅ 已发布 |
+| 23 | 2026-07-24 | [Claude Opus 5 发布：能力逼近 Fable 5，价格一分不涨](./articles/ai/2026-07-24_claude-opus-5/) | ✅ 已发布 |
+| 24 | 2026-07-20 | [WAIC 散场了，真正的问题才开始](./articles/ai/2026-07-20_waic-2026-aftermath/) | ✅ 已发布 |
+| 25 | 2026-07-15 | [AI 伴侣「紧箍咒」落地：一部新规划下的红线](./articles/ai/2026-07-15_ai-companion-regulation/) | ✅ 已发布 |
+| 26 | 2026-07-09 | [GPT-5.6 全量上线：三档模型杀穿性价比](./articles/ai/2026-07-09_gpt-5-6-launch/) | ✅ 已发布 |
+| 27 | 2026-07-01 | [英伟达 ASPIRE：机器人的「Skill 时刻」](./articles/ai/2026-07-01_nvidia-aspire-robotics/) | ✅ 已发布 |
+| 28 | 2026-06-07 | [英伟达造CPU了：RTX Spark 意味着什么？](./articles/ai/2026-06-07_nvidia-rtx-spark/) | ✅ 已发布 |
+| 29 | 2026-06-07 | [苹果 WWDC 2026：Siri 的「救赎之战」](./articles/ai/2026-06-07_apple-wwdc-siri/) | ✅ 已发布 |
+| 30 | 2026-06-07 | [Anthropic 要 IPO 了：AI公司的「成人礼」](./articles/ai/2026-06-07_anthropic-ipo/) | ✅ 已发布 |
+| 31 | 2026-06-07 | [阿里千问开放第三方Agent，微信AI同日开放开发者接入——AI助手开始「能办事」了](./articles/ai/2026-06-07_alibaba-qwen-agent/) | ✅ 已发布 |
+| 32 | 2026-06-07 | [AI安全：科学家们坐不住了——解读《IDAIS伦敦宣言》](./articles/ai/2026-06-07_ai-safety-london-declaration/) | ✅ 已发布 |
+| 33 | 2026-06-07 | [AI军备竞赛到底有多烧钱？——800亿美元能建什么？](./articles/ai/2026-06-07_ai-infra-cost/) | ✅ 已发布 |
+| 34 | 2026-05-26 | [从流量经济到 Token 经济：AI 正在重写产品和商业常识 — 5 个反共识](./articles/ai/2026-05-26_ai-internet-rules-fail/) | ✅ 已发布 |
+| 35 | 2026-05-23 | [AI 和数学家一起，反证了一道 80 年猜想的上界](./articles/ai/2026-05-23_ai-math-proof/) | ✅ 已发布 |
+| 36 | 2026-05-23 | [5月IPO三国杀：SpaceX带着22万张GPU入场](./articles/ai/2026-05-23_ai-ipo-era/) | ✅ 已发布 |
+| 37 | 2026-05-21 | [DeepSeek 战略转向：从「不融资」到「融对资」](./articles/ai/2026-05-21_deepseek-harness-funding/) | ✅ 已发布 |
+| 38 | 2026-05-18 | [DeepSeek 融资拆解：500亿背后的战略棋局](./articles/ai/2026-05-18_deepseek-funding/) | ✅ 已发布 |
+| 39 | 2026-05-17 | [Anthropic 估值 $9000 亿超越 OpenAI](./articles/ai/2026-05-17_anthropic-900b-valuation/) | ✅ 已发布 |
+| 40 | 2026-05-17 | [AI 编码 Agent 终端战争](./articles/ai/2026-05-17_ai-coding-agent-war/) | ✅ 已发布 |
+| 41 | 2026-05-03 | [部署静态网站踩坑实录](./articles/ai/2026-05-03_deploy-static-site-lessons/) | ✅ 已发布 |
+| 42 | 2026-04-29 | [ChatGPT 开始投放广告了](./articles/ai/2026-04-29_chatgpt-ads-breakdown/) | ✅ 已发布 |
+| 43 | 2026-04-24 | [DeepSeek V4 深度解读](./articles/ai/2026-04-24_deepseek-v4-deep-dive/) | ✅ 已发布 |
 
 ## 🎨 非 AI 分享（share/）
 
@@ -161,15 +162,17 @@ yeranyang-cn/
 ### 发布流程
 
 ```
-选题确定 → 脚手架生成 → 撰写 canonical 网站原文 → 三轮审核定稿（review-log.md）
-  → 派生公众号版与素材（cover/poster/illustrations）→ 部署网站并验证阅读原文
+选题确定 → 脚手架生成 → 撰写 canonical 网站原文 → 3-5 轮审核定稿（事实核查+稿件审核+表达优化+言之有物，review-log.md）
+  → 派生公众号版与素材（cover/poster/illustrations）→ 审核定稿后同步首页/索引链 → 部署网站并验证阅读原文
   → 草稿预检 → 一键进入公众号草稿箱 → 手机终审 → 作者手动发布
   → 分别更新网站状态与公众号状态
 ```
 
 > 📐 **内容创作与交付规范**：所有写作、排版、审核、交付、发布规范，统一见 **[`CONTENT_STANDARD.md`](./CONTENT_STANDARD.md)**（唯一真相源）。
 >
-> 🔍 **三轮审核规范**：文章发布前须通过至少三轮审核且连续无事实/数据错误方可定稿，见 [`CONTENT_STANDARD.md`](./CONTENT_STANDARD.md) §9。
+> 🔍 **3-5 轮审核规范**：所有新生产内容发布前须通过 3-5 轮审核（3 轮底线，事实密集/信源冲突/重大选题 4-5 轮），含事实核查、稿件审核、表达优化与「言之有物」把关，连续 3 轮无事实/数据错误方可定稿，见 [`CONTENT_STANDARD.md`](./CONTENT_STANDARD.md) §9。
+>
+> ✍️ **言之有物红线**：每段都要有事实、数据、推理或读者带得走的洞见，不注水、不空话、不靠情绪撑篇幅，见 [`CONTENT_STANDARD.md`](./CONTENT_STANDARD.md) §1.4。
 >
 > 🤖 **智能体协作**：面向智能体的可复用技能沉淀在 [`skills/`](./skills/) 目录，含 `git-history-sanitize`（git 历史敏感信息抹除，已脱敏开源就绪）；内容创作规范 skill `ai-article-standard` 待同步后并入。
 

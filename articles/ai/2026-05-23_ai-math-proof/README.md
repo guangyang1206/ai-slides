@@ -4,10 +4,10 @@
 - **作者**：艾AI
 - **选题类型**：深度解读·科学突破
 - **核心事件**：OpenAI 通用推理模型反证了离散几何中 Erdős 单位距离问题关于上界的核心猜想（n^(1+o(1))），成果由 9 位数学家联合署名背书，菲尔兹奖得主 Timothy Gowers 称"若以人类署名投稿《数学年鉴》会毫不犹豫推荐发表"。
-- **编辑状态**：`editorialStatus=draft`｜`websiteStatus=draft`｜`wechatStatus=unpublished`
+- **编辑状态**：`editorialStatus=ready`｜`websiteStatus=draft`｜`wechatStatus=unpublished`
 - **初稿字数**：正文约 3700 字（HTML 标签外纯文本）
 - **canonicalUrl**：https://yeranyang.cn/articles/ai/2026-05-23_ai-math-proof/article-full.html
-- **审核状态**：本文于三轮审核规范（2026-08-17）确立前发布，未经历三轮审核流程；`review-log.md` 已有规范化记录。**如需定稿，建议按 CONTENT_STANDARD.md §9 补做三轮审核。**
+- **审核状态**：3-5 轮审核通过（2026-11-27，见 review-log.md）；websiteStatus 保持原值不变。
 
 ---
 

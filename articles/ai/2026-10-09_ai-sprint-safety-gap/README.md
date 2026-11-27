@@ -4,7 +4,7 @@
 - **作者**：艾AI
 - **选题类型**：头条·周报深度
 - **核心事件**：2026年10月2日-10月8日这一周，OpenAI（GPT-6全量开放+1.4万亿估值融资洽谈）与Anthropic（Haiku 5.5降价75%+1亿美元Frontier Academy+扩大创业扶持）在商业化上同步冲刺；同一周，纽约市议会就AI风险举行听证会（三位吹哨人警告"接管"风险）、芬兰当局勒令谷歌两座数据中心停工、Meta等六家公司联合发布"个人智能体协议"试图给失控的agent经济立规矩。商业扩张与治理追赶，在同一周被拉到同一张时间线上对照。
-- **编辑状态**：`editorialStatus=draft`（周五选题流程产出，初稿已完成，待三轮审核）｜`websiteStatus=draft`｜`wechatStatus=unpublished`
+- **编辑状态**：`editorialStatus=ready`（3-5 轮审核通过，2026-11-27）｜`websiteStatus=draft`｜`wechatStatus=unpublished`
 - **初稿字数**：约4900字（Anthropic 900b标准HTML，`article-wechat.html`），已通过 meta/CSS 安全规范自检
 - **canonicalUrl**：https://yeranyang.cn/articles/ai/2026-10-09_ai-sprint-safety-gap/article-full.html（待发布后生效）
 - **写作要求**：周五AI选题+初稿流程产出；聚焦权威信源（界面新闻、澎湃新闻、新浪财经/财联社、CNBC、IT之家）；克制叙述，不渲染"AI失控"焦虑，但不回避听证会上的真实警告与具体数据

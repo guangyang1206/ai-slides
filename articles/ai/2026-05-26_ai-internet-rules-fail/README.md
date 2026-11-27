@@ -4,10 +4,10 @@
 - **作者**：艾AI
 - **选题类型**：深度观点·商业模式
 - **核心事件**：腾讯财报会上管理层未大谈 AI 用户增长，转而反复强调"推理成本可控性"与"AI 对主业的反哺"。以此为切口，提出 5 个反共识判断：当用户越多亏损越大时，互联网沿用二十年的"用户数 × 留存率"增长公式正在失效，产品与商业常识被重写。
-- **编辑状态**：`editorialStatus=draft`｜`websiteStatus=draft`｜`wechatStatus=unpublished`
+- **编辑状态**：`editorialStatus=ready`｜`websiteStatus=draft`｜`wechatStatus=unpublished`
 - **初稿字数**：正文约 2400 字（HTML 标签外纯文本）
 - **canonicalUrl**：https://yeranyang.cn/articles/ai/2026-05-26_ai-internet-rules-fail/article-full.html
-- **审核状态**：本文于三轮审核规范（2026-08-17）确立前发布，未经历三轮审核流程；`review-log.md` 已有规范化记录。**如需定稿，建议按 CONTENT_STANDARD.md §9 补做三轮审核。**
+- **审核状态**：3-5 轮审核通过（2026-11-27，见 review-log.md）；websiteStatus 保持原值不变。
 
 ---
 

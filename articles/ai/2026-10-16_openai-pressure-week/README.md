@@ -4,7 +4,7 @@
 - **作者**：艾AI
 - **选题类型**：头条·周报深度
 - **核心事件**：2026年10月9日-10月15日这一周，OpenAI在数日内连续遭遇三重法律/安全压力——美国八个州总检察长就ChatGPT安全问题提起协同诉讼、苹果商业秘密诉讼听证会上法官暗示将支持苹果（OpenAI主动承诺限制使用涉诉信息）、一名工程师因在高管会议室藏匿窃听器被FBI逮捕；同一周，下一代旗舰模型因安全对齐测试未完成，年内发布存疑。与此同时，竞争对手全线提速：谷歌发布Gemini 4 Argon、Meta发布Muse Wonder系列重返前沿竞争、Anthropic披露Q3营收168亿美元并筹备11月IPO。
-- **编辑状态**：`editorialStatus=draft`（周五选题流程产出，初稿已完成，待三轮审核）｜`websiteStatus=draft`｜`wechatStatus=unpublished`
+- **编辑状态**：`editorialStatus=ready`（3-5 轮审核通过，2026-11-27）｜`websiteStatus=draft`｜`wechatStatus=unpublished`
 - **初稿字数**：正文约2600字（HTML标签外纯文本约4400字符，含标点与参考文献），Anthropic 900b标准HTML（`article-wechat.html`），已通过 meta/CSS 安全规范自检（无 rgba/gradient/flex/grid，charset/viewport 均合规）
 - **canonicalUrl**：https://yeranyang.cn/articles/ai/2026-10-16_openai-pressure-week/article-full.html（待发布后生效）
 - **写作要求**：周五AI选题+初稿流程产出；聚焦权威信源（新浪财经、财联社、腾讯新闻、CNBC、界面新闻等）；克制叙述，不渲染"OpenAI要完了"式焦虑，但不回避具体的诉讼细节与数据口径

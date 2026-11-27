@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026-11-27_jensen-huang-reinstatement-precedent",
+    "date": "2026-11-27",
+    "title": "从\"不会复职\"到全票恢复：黄仁勋11天复职案，留下了什么先例",
+    "desc": "董事会六天前说「不」、六天后全票说「好」；SEC 文件写明「听取了美国政府高层的意见」，标普随后把评级列入负面观察——这 11 天留下的，是一个关于企业治理独立性边界的先例。",
+    "tags": [
+      "governance",
+      "policy"
+    ],
+    "status": "draft",
+    "editorialStatus": "ready",
+    "websiteStatus": "draft",
+    "wechatStatus": "unpublished",
+    "updatedAt": "2026-11-27",
+    "freshnessCheckedAt": "2026-11-27",
+    "canonicalUrl": "https://yeranyang.cn/articles/ai/2026-11-27_jensen-huang-reinstatement-precedent/article-full.html"
+  },
+  {
     "id": "2026-04-24_deepseek-v4-deep-dive",
     "date": "2026-04-24",
     "title": "DeepSeek V4 深度解读",
@@ -141,11 +158,11 @@
       "tech"
     ],
     "status": "published",
-    "editorialStatus": "draft",
+    "editorialStatus": "ready",
     "websiteStatus": "published",
     "wechatStatus": "unpublished",
     "updatedAt": "2026-05-23",
-    "freshnessCheckedAt": "2026-05-23",
+    "freshnessCheckedAt": "2026-11-27",
     "canonicalUrl": "https://yeranyang.cn/articles/ai/2026-05-23_ai-math-proof/article-full.html"
   },
   {
@@ -157,11 +174,11 @@
       "scope"
     ],
     "status": "published",
-    "editorialStatus": "draft",
+    "editorialStatus": "ready",
     "websiteStatus": "published",
     "wechatStatus": "unpublished",
     "updatedAt": "2026-05-26",
-    "freshnessCheckedAt": "2026-05-26",
+    "freshnessCheckedAt": "2026-11-27",
     "canonicalUrl": "https://yeranyang.cn/articles/ai/2026-05-26_ai-internet-rules-fail/article-full.html"
   },
   {
@@ -583,11 +600,11 @@
       "business"
     ],
     "status": "draft",
-    "editorialStatus": "draft",
+    "editorialStatus": "ready",
     "websiteStatus": "draft",
     "wechatStatus": "unpublished",
     "updatedAt": "2026-10-09",
-    "freshnessCheckedAt": "2026-10-09",
+    "freshnessCheckedAt": "2026-11-27",
     "canonicalUrl": "https://yeranyang.cn/articles/ai/2026-10-09_ai-sprint-safety-gap/article-full.html"
   },
   {
@@ -600,11 +617,11 @@
       "company"
     ],
     "status": "draft",
-    "editorialStatus": "draft",
+    "editorialStatus": "ready",
     "websiteStatus": "draft",
     "wechatStatus": "unpublished",
     "updatedAt": "2026-10-16",
-    "freshnessCheckedAt": "2026-10-16",
+    "freshnessCheckedAt": "2026-11-27",
     "canonicalUrl": "https://yeranyang.cn/articles/ai/2026-10-16_openai-pressure-week/article-full.html"
   },
   {
@@ -617,11 +634,11 @@
       "tech"
     ],
     "status": "draft",
-    "editorialStatus": "draft",
+    "editorialStatus": "ready",
     "websiteStatus": "draft",
     "wechatStatus": "unpublished",
     "updatedAt": "2026-10-23",
-    "freshnessCheckedAt": "2026-10-23",
+    "freshnessCheckedAt": "2026-11-27",
     "canonicalUrl": "https://yeranyang.cn/articles/ai/2026-10-23_ai-agent-monitoring-blindspot/article-full.html"
   },
   {
@@ -652,11 +669,11 @@
       "company"
     ],
     "status": "draft",
-    "editorialStatus": "draft",
+    "editorialStatus": "ready",
     "websiteStatus": "draft",
     "wechatStatus": "unpublished",
     "updatedAt": "2026-11-13",
-    "freshnessCheckedAt": "2026-11-13",
+    "freshnessCheckedAt": "2026-11-27",
     "canonicalUrl": "https://yeranyang.cn/articles/ai/2026-11-13_ai-capex-bill-comes-due/article-full.html"
   },
   {
@@ -669,11 +686,11 @@
       "company"
     ],
     "status": "draft",
-    "editorialStatus": "draft",
+    "editorialStatus": "ready",
     "websiteStatus": "draft",
     "wechatStatus": "unpublished",
     "updatedAt": "2026-11-06",
-    "freshnessCheckedAt": "2026-11-06",
+    "freshnessCheckedAt": "2026-11-27",
     "canonicalUrl": "https://yeranyang.cn/articles/ai/2026-11-06_ai-funding-reality-check/article-full.html"
   },
   {
@@ -686,11 +703,11 @@
       "company"
     ],
     "status": "draft",
-    "editorialStatus": "draft",
+    "editorialStatus": "ready",
     "websiteStatus": "draft",
     "wechatStatus": "unpublished",
     "updatedAt": "2026-11-20",
-    "freshnessCheckedAt": "2026-11-20",
+    "freshnessCheckedAt": "2026-11-27",
     "canonicalUrl": "https://yeranyang.cn/articles/ai/2026-11-20_ai-trust-ledger/article-full.html"
   },
   {
@@ -703,11 +720,11 @@
       "tech"
     ],
     "status": "draft",
-    "editorialStatus": "draft",
+    "editorialStatus": "ready",
     "websiteStatus": "draft",
     "wechatStatus": "unpublished",
     "updatedAt": "2026-10-30",
-    "freshnessCheckedAt": "2026-10-30",
+    "freshnessCheckedAt": "2026-11-27",
     "canonicalUrl": "https://yeranyang.cn/articles/ai/2026-10-30_ai-linux-root-53min/article-full.html"
   }
 ]

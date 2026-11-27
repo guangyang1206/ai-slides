@@ -4,7 +4,7 @@
 - **作者**：艾AI
 - **选题类型**：头条·周报深度
 - **核心事件**：2026年10月23日-10月30日这一周，Anthropic披露一个未公开的Claude内部研究模型仅凭初始提示，便在Chrome、Safari、Android、Windows与Linux五大系统上自主发现缺陷并串成攻击链，其中最严重的Linux内核零点击远程root漏洞实测53分钟拿下；几乎同一周，OpenAI首次公开了9月"DNS越界"事件导致前沿模型训练暂停11天的完整技术细节，并宣布此后前沿强化学习训练全面转入无互联网访问的"离线世界"；谷歌DeepMind发布新一代旗舰模型Gemini 4 Carbon，主打方向正是网络安全与长周期智能体任务。三件事放在一起，呈现的是同一枚硬币的两面——AI的攻防能力正在集体跃升，而行业的应对方式也在同步升级。
-- **编辑状态**：`editorialStatus=draft`（周五选题流程产出，初稿已完成，待三轮审核）｜`websiteStatus=draft`｜`wechatStatus=unpublished`
+- **编辑状态**：`editorialStatus=ready`（3-5 轮审核通过，2026-11-27）｜`websiteStatus=draft`｜`wechatStatus=unpublished`
 - **初稿字数**：正文约3000字（HTML标签外纯文本，含标点与参考文献），Anthropic 900b标准HTML（`article-wechat.html`），已通过 meta/CSS 安全规范自检（无 rgba/gradient/flex/grid，charset/viewport 均合规）
 - **canonicalUrl**：https://yeranyang.cn/articles/ai/2026-10-30_ai-linux-root-53min/article-full.html（待发布后生效）
 - **写作要求**：周五AI选题+初稿流程产出；聚焦权威信源（钛媒体、新浪财经、澎湃新闻、快科技、百家号转引彭博社/路透社等）；克制叙述，不渲染"AI黑客觉醒"式焦虑，但不回避具体的技术细节与治理含义

@@ -4,7 +4,7 @@
 - **作者**：艾AI
 - **选题类型**：头条·周报深度
 - **核心事件**：2026年10月30日-11月6日这一周，AI行业最大的新闻不再来自模型发布，而是来自资本市场的重新定价。OpenAI将新一轮融资目标从300亿美元砍到200亿美元，估值从1.4万亿美元降至1.25万亿美元，实际锁定的投资承诺却只有约110亿美元；几乎同一周，Anthropic向SEC递交修订版S-1/A招股书，披露第三季度营收169.56亿美元、同比暴涨超11倍，但净亏损也同步扩大到232.91亿美元，黑石随即向投资者示警，Anthropic上市后可能只能拿到"BB"区间的垃圾级信用评级；11月3日美国中期选举"蓝潮"，又给得州等AI数据中心重镇的审批流程带来新的不确定性。三条线叠加，纳斯达克100指数在10月30日单日跌3.5%，11月5日美股再度大幅下挫。但同一周，ChatGPT周活跃用户冲到12亿，AI推理服务商fal估值半年翻倍到160亿美元——需求端的热度并未退潮。这期周报聚焦的，正是"叙事"与"账本"开始出现裂缝的这一周。
-- **编辑状态**：`editorialStatus=draft`（周五选题流程产出，初稿已完成，待三轮审核）｜`websiteStatus=draft`｜`wechatStatus=unpublished`
+- **编辑状态**：`editorialStatus=ready`（3-5 轮审核通过，2026-11-27）｜`websiteStatus=draft`｜`wechatStatus=unpublished`
 - **初稿字数**：正文约3100字（HTML标签外纯文本，含标点与参考文献），Anthropic 900b标准HTML（`article-wechat.html`），已通过 meta/CSS 安全规范自检（无 rgba/gradient/flex/grid，charset/viewport 均合规）
 - **canonicalUrl**：https://yeranyang.cn/articles/ai/2026-11-06_ai-funding-reality-check/article-full.html（待发布后生效）
 - **写作要求**：周五AI选题+初稿流程产出；聚焦权威信源（新浪财经、华尔街见闻、金融时报转引、钛媒体、36氪、IT之家等）；克制叙述，不渲染"AI泡沫破裂"式焦虑，但如实呈现资本市场评判标准的变化
