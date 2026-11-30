@@ -1,6 +1,6 @@
 {
   "_comment": "首页「分享」板块的唯一数据源。新增分享时：① 在 share/<slug>/ 放好页面 ② 在这里登记一条 ③ 在 share/README.md 表格补一行。accent 取值：green / blue / purple / amber / rose。glyph 为缩略图上的几何符号，用简洁符号，不用 emoji 面孔。",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-11-30",
   "groups": [
     {
       "id": "talk",
@@ -10,10 +10,10 @@
         {
           "slug": "ai-collab-union",
           "title": "AI时代下的人机协同",
-          "desc": "用 WorkBuddy 上手：说清需求、核对结果、沉淀做法。面向普通职工的讲座：活动海报 + 49 页正文（其中 25 页可在精简模式下跳过），含 45 分钟互动。",
+          "desc": "认识 AI，使用 AI，再思考人与 AI 的边界与协同。以 WorkBuddy 和一份虚构例会记录为例，从理解原理走到实际任务、核对结果和持续磨合。",
           "url": "share/ai-collab-union/",
           "date": "2026-11",
-          "format": "Web slides · 海报 + 49 页正文",
+          "format": "Web slides · 26 页 · 三段主线",
           "accent": "blue",
           "glyph": "▣"
         },
