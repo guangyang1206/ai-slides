@@ -16,7 +16,7 @@
     { id: 'E07', name: '记忆', org: 'WorkBuddy 功能说明', note: '背景上下文可以更正、删除或关闭，也需要核对时效。', url: 'https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Memory' },
     { id: 'E08', name: '技能', org: 'WorkBuddy 功能说明', note: '使用技能前，确认来源、权限和数据流向。', url: 'https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market' },
     { id: 'E09', name: '资料库', org: 'WorkBuddy 功能说明', note: '保存材料与成果；保存、共享和发布有不同的权限边界。', url: 'https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Library' },
-    { id: 'E10', name: '更新日志', org: 'WorkBuddy 文档', note: '功能开放范围以当前账号与客户端为准。', url: 'https://www.workbuddy.cn/docs/workbuddy/Changelog' },
+    { id: 'E10', name: '更新日志', org: 'WorkBuddy 文档 · 2026-11-30 核对', note: '页面顶部为 5.12.1（11-27，灰度中）；5.12.0 介绍插件统一管理。功能开放范围以账号与客户端为准。', url: 'https://www.workbuddy.cn/docs/workbuddy/Changelog' },
     { id: 'E11', name: '创建任务', org: 'WorkBuddy 文档', note: '提供目标、输入、输出与约束，添加材料和工作目录。', url: 'https://www.workbuddy.cn/docs/workbuddy/Create-Task' },
     { id: 'E12', name: '左侧导航栏', org: 'WorkBuddy 功能说明', note: '入口名称可能随版本变化，以当前客户端为准。', url: 'https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Sidebar' },
     { id: 'E13', name: '新建任务栏', org: 'WorkBuddy 功能说明', note: '工作模式、材料输入、模型入口、工作空间与权限。', url: 'https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Task-Bar' },
@@ -32,7 +32,7 @@
     { id: 'E23', name: 'SkillHub 技能市场', org: '腾讯 SkillHub 官网', note: '查找技能与了解使用说明。', url: 'https://skillhub.tencent.com/' },
     { id: 'E24', name: 'WorkBuddy 专家团官方发布', org: '腾讯云开发者社区 · 2026年3月', note: '专家与专家团的协作方式介绍。', url: 'https://cloud.tencent.com/developer/article/2640403' },
     { id: 'E25', name: 'WorkBuddy 企业版发布！连接超级个体，打造超级团队', org: '腾讯新闻 · 2026-06-12', note: '助理渠道与团队协作；开放范围以账号与版本为准。', url: 'https://new.qq.com/rain/a/20260612A00X7J00' },
-    { id: 'E26', name: 'AI Today and Vision of the Future（Jensen Huang × Ilya Sutskever）', org: 'NVIDIA GTC 2023 · 会议回放', note: '关于 AI 能力与未来发展的讨论。', url: 'https://www.nvidia.com/en-us/on-demand/session/gtcspring23-s52092/' },
+    { id: 'E26', name: 'AI Opener: OpenAI’s Sutskever in Conversation With Jensen Huang', org: 'Rick Merritt · NVIDIA 官方博客 · 2023-03-22', note: '正文据此报道转述语言预测与世界信息的关系；报道不是原视频逐字稿。', url: 'https://blogs.nvidia.com/blog/sutskever-openai-gtc/' },
     { id: 'E27', name: 'Clarke’s Laws', org: 'The Encyclopedia of Science Fiction · 2016', note: '克拉克第三定律的原文与出处。', url: 'https://sf-encyclopedia.com/entry/clarkes_laws' }
   ];
 
