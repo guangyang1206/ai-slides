@@ -1,0 +1,221 @@
+{
+  "browser": "149.0.7827.3",
+  "desktop": [
+    [
+      1920,
+      1080
+    ],
+    [
+      1600,
+      900
+    ],
+    [
+      1366,
+      768
+    ]
+  ],
+  "layouts": [],
+  "mobile": [
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "slides": 30
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "slides": 30
+    }
+  ],
+  "tests": [
+    {
+      "name": "token-step",
+      "pass": true
+    },
+    {
+      "name": "public-quote-exact",
+      "pass": true
+    },
+    {
+      "name": "token-context-reset",
+      "pass": true
+    },
+    {
+      "name": "token-context-value",
+      "pass": true
+    },
+    {
+      "name": "token-stops-at-end",
+      "pass": true
+    },
+    {
+      "name": "agent-action-explanation",
+      "pass": true
+    },
+    {
+      "name": "clipboard-exact",
+      "pass": true
+    },
+    {
+      "name": "prompt-scroll-accessible",
+      "pass": true
+    },
+    {
+      "name": "evidence-source",
+      "pass": true
+    },
+    {
+      "name": "evidence-layout",
+      "pass": true
+    },
+    {
+      "name": "evidence-version",
+      "pass": true
+    },
+    {
+      "name": "evidence-publish",
+      "pass": true
+    },
+    {
+      "name": "evidence-tab-isolation",
+      "pass": true
+    },
+    {
+      "name": "fact-highlight",
+      "pass": true
+    },
+    {
+      "name": "method-card-clipboard",
+      "pass": true
+    },
+    {
+      "name": "cost-prepare",
+      "pass": true
+    },
+    {
+      "name": "cost-draft",
+      "pass": true
+    },
+    {
+      "name": "cost-review",
+      "pass": true
+    },
+    {
+      "name": "cost-rework",
+      "pass": true
+    },
+    {
+      "name": "cost-no-invented-numbers",
+      "pass": true
+    },
+    {
+      "name": "focused-button-does-not-turn-page",
+      "pass": true
+    },
+    {
+      "name": "risk-confirmation",
+      "pass": true
+    },
+    {
+      "name": "menu-count",
+      "pass": true
+    },
+    {
+      "name": "dialog-no-turn",
+      "pass": true
+    },
+    {
+      "name": "dialog-focus",
+      "pass": true
+    },
+    {
+      "name": "notes-current",
+      "pass": true
+    },
+    {
+      "name": "home-key",
+      "pass": true
+    },
+    {
+      "name": "end-key",
+      "pass": true
+    },
+    {
+      "name": "previous-key",
+      "pass": true
+    },
+    {
+      "name": "space-key",
+      "pass": true
+    },
+    {
+      "name": "reading-toggle",
+      "pass": true
+    },
+    {
+      "name": "presentation-toggle",
+      "pass": true
+    },
+    {
+      "name": "images-loaded",
+      "pass": true
+    },
+    {
+      "name": "cost-stages-ready",
+      "pass": true
+    },
+    {
+      "name": "reduced-motion",
+      "pass": true
+    },
+    {
+      "name": "motion-opt-in",
+      "pass": true
+    },
+    {
+      "name": "hash-restore",
+      "pass": true
+    },
+    {
+      "name": "mobile-default-reading",
+      "pass": true
+    },
+    {
+      "name": "reading-390-no-page-overflow",
+      "pass": true
+    },
+    {
+      "name": "mobile-cost-cards-accessible",
+      "pass": true
+    },
+    {
+      "name": "reading-768-no-page-overflow",
+      "pass": true
+    },
+    {
+      "name": "download-大纲.md",
+      "pass": true
+    },
+    {
+      "name": "download-文档说明.md",
+      "pass": true
+    },
+    {
+      "name": "download-案例说明.md",
+      "pass": true
+    },
+    {
+      "name": "download-来源与阅读索引.md",
+      "pass": true
+    },
+    {
+      "name": "offline-file-mode",
+      "pass": true
+    },
+    {
+      "name": "no-render-network-dependencies",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

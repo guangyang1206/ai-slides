@@ -1,0 +1,10 @@
+# Local development and browser artifacts (keep scripts and reviewed result JSON)
+node_modules/
+.playwright-cli/
+tests/*.png
+tests/*.webm
+tests/*.zip
+tests/package-check-*/
+tests/v31-package-check-*/
+.DS_Store
+*.log

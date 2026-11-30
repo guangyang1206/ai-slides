@@ -8,6 +8,16 @@
       "desc": "面向现场观众的 slides，可扫码自取",
       "items": [
         {
+          "slug": "2026-ai-together",
+          "title": "与 AI 一起，把事情做好",
+          "desc": "认识 AI、使用 AI，再思考人与 AI 的边界与协同。通过有出处的真实写作案例，理解如何提出要求、核验成果，并保留人的判断与主动权。",
+          "url": "share/2026-ai-together/",
+          "date": "2026-11",
+          "format": "Web slides · 30 页 · 真实案例",
+          "accent": "blue",
+          "glyph": "◇"
+        },
+        {
           "slug": "ai-collab-union",
           "title": "AI时代下的人机协同",
           "desc": "认识 AI，使用 AI，再思考人与 AI 的边界与协同。以 WorkBuddy 和一份虚构例会记录为例，从理解原理走到实际任务、核对结果和持续磨合。",
