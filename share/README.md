@@ -24,7 +24,7 @@
 | 子目录 | 内容 | 首发日期 | 访问地址 |
 |-------|-----|--------|---------|
 | `2026-ai-together/` | 与 AI 一起，把事情做好 · 30 页真实案例版；认识 AI → 使用 AI → 边界与协同。网页、Markdown、内容源与构建检查脚本一并由 Git 管理，归属本地维护，不覆盖既有分享 | 2026-11 | https://yeranyang.cn/share/2026-ai-together/ |
-| `ai-collab-union/` | AI时代下的人机协同 · 26 页通用版：认识 AI → 使用 AI → 边界与协同；合并重复内容，采用 Awesome DESIGN.md 的 Linear × Apple 浅色融合规范；默认先展示独立活动海报，不计正文页码，点击进入正文，首尾可扫码，含可下载练习材料 | 2026-11 | https://yeranyang.cn/share/ai-collab-union/ |
+| `ai-collab-union/` | AI时代下的人机协同 · 26 页通用版：认识 AI → 使用 AI → 边界与协同；合并重复内容，采用 getdesign.md 的 Miro 视觉参考：白色画布、黄色点缀、柔和彩卡与黑色胶囊按钮；默认先展示独立活动海报，不计正文页码，点击进入正文，首尾可扫码，含可下载练习材料 | 2026-11 | https://yeranyang.cn/share/ai-collab-union/ |
 | `xauat-2026/` | 西安建筑科技大学校友分享 · 当人工智能开始涌现·人往何处 | 2026-07 | https://yeranyang.cn/share/xauat-2026/ |
 | `ai-enlightenment/` | AI 启蒙 · 从零理解 AI · 面向非技术观众的双语（EN / 中）科普 slides | 2025 首发 · 2026-08 更新 | https://yeranyang.cn/share/ai-enlightenment/ |
 | `workbuddy-intro/` | WorkBuddy 产品介绍 web slides · 12 页中文版 · 面向外部大众用户 | 2026-08 | https://yeranyang.cn/share/workbuddy-intro/ |

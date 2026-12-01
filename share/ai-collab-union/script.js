@@ -109,7 +109,6 @@
   let current = 0;
   let openPanel = null;
   let returnFocus = null;
-  let hero = null;
 
   /* ---------- 目录与分段进度：以正文页数为尺度 ---------- */
   indexList.replaceChildren();
@@ -289,7 +288,6 @@
       try { history.replaceState(null, '', '#' + target.id); }
       catch (e) { /* 本地文件环境可能不允许改写历史记录。 */ }
     }
-    if (current === 0 && hero) hero.render();
   }
   function step(direction) {
     if (current === -1) { if (direction > 0) goTo(0); return; }
@@ -457,81 +455,7 @@
     });
   });
 
-  /* ---------- three.js：静态线框，仅在显示或布局改变时渲染 ---------- */
-  function initHero() {
-    const holder = $('#hero3d');
-    if (!holder) return;
-    holder.setAttribute('aria-hidden', 'true');
-    if (typeof THREE === 'undefined') { holder.classList.add('is-fallback'); return; }
-    let renderer;
-    try {
-      renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true, powerPreference: 'low-power' });
-    } catch (e) { holder.classList.add('is-fallback'); return; }
-    renderer.setClearColor(0x000000, 0);
-    holder.appendChild(renderer.domElement);
-    const scene = new THREE.Scene();
-    const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 100);
-    const group = new THREE.Group();
-    group.rotation.set(0.12, 0.28, -0.08);
-    scene.add(group);
-    const outer = new THREE.LineSegments(
-      new THREE.WireframeGeometry(new THREE.IcosahedronGeometry(2.45, 1)),
-      new THREE.LineBasicMaterial({ color: 0x5e6ad2, transparent: true, opacity: 0.55 })
-    );
-    outer.rotation.set(0.12, 0.35, 0);
-    group.add(outer);
-    const inner = new THREE.LineSegments(
-      new THREE.WireframeGeometry(new THREE.IcosahedronGeometry(1.55, 0)),
-      new THREE.LineBasicMaterial({ color: 0x1d1d1f, transparent: true, opacity: 0.2 })
-    );
-    inner.rotation.set(-0.14, -0.25, 0.18);
-    group.add(inner);
-    const points = [];
-    for (let i = 0; i <= 160; i++) {
-      const angle = (i / 160) * Math.PI * 2;
-      points.push(new THREE.Vector3(Math.cos(angle) * 3.35, Math.sin(angle) * 3.35, 0));
-    }
-    const ring = new THREE.Line(
-      new THREE.BufferGeometry().setFromPoints(points),
-      new THREE.LineBasicMaterial({ color: 0x0066cc, transparent: true, opacity: 0.28 })
-    );
-    ring.rotation.set(Math.PI / 2.6, 0.25, 0.15);
-    group.add(ring);
-    const ring2 = new THREE.Line(
-      new THREE.BufferGeometry().setFromPoints(points.map(point => point.clone().multiplyScalar(0.86))),
-      new THREE.LineBasicMaterial({ color: 0x1d1d1f, transparent: true, opacity: 0.12 })
-    );
-    ring2.rotation.set(Math.PI / 2.1, -0.3, 0.5);
-    group.add(ring2);
-
-    let renderedWidth = 0, renderedHeight = 0, renderedRatio = 0;
-    function render(force = false) {
-      const width = holder.clientWidth;
-      const height = holder.clientHeight;
-      const ratio = Math.min(window.devicePixelRatio || 1, 2);
-      if (current !== 0 || !width || !height) return;
-      if (force !== true && width === renderedWidth && height === renderedHeight && ratio === renderedRatio) return;
-      renderedWidth = width;
-      renderedHeight = height;
-      renderedRatio = ratio;
-      renderer.setPixelRatio(ratio);
-      renderer.setSize(width, height, false);
-      camera.aspect = width / height;
-      camera.position.set(0, 0, 11 / Math.min(camera.aspect, 1));
-      camera.updateProjectionMatrix();
-      renderer.render(scene, camera);
-    }
-    hero = { render };
-    window.addEventListener('resize', render, { passive: true });
-    if (window.ResizeObserver) new ResizeObserver(render).observe(holder);
-    if (document.fonts) {
-      document.fonts.ready.then(() => render(true));
-      document.fonts.addEventListener('loadingdone', () => render(true));
-    }
-    render();
-  }
-
+  /* 封面改用语义化 HTML 协作白板，无需 WebGL 或外部图形依赖。 */
   goTo(fromHash());
-  initHero();
   console.info('[deck] 就绪：26正文 / 3段。');
 })();
